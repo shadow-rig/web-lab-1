@@ -1,0 +1,2 @@
+User-agent: *
+Disallow: /hidden_3829_secret_portal

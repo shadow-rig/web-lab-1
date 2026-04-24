@@ -1,0 +1,11 @@
+services:
+  lab-box:
+    build: .
+    container_name: shadow_lab_container
+    ports:
+      - "80:80"
+      - "2222:22"
+      - "21:21"
+    volumes:
+      - ./www:/var/www/html  # This maps your local files to the web server
+    restart: unless-stopped
